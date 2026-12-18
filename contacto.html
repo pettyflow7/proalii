@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | PROALIT</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="index.html" aria-label="PROALIT, inicio"><img class="logo-img" src="assets/logo-proalit.webp" alt="Logotipo de PROALIT"></a>
+  <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="nosotros.html">Nosotros</a><a class="active" aria-current="page" href="contacto.html">Contacto</a></nav>
+  <a class="nav-cta" href="catalogo.html">Ver productos</a>
+</header>
+<main>
+  <section class="page-hero"><span class="eyebrow">CONTACTO</span><h1>Hablemos de<br><em>PROALIT.</em></h1><p>¿Tienes una consulta sobre nuestros productos? Estamos preparando este espacio para conectarte con el canal comercial oficial.</p></section>
+  <section class="contact section">
+    <div class="contact-info">
+      <span class="eyebrow">INFORMACIÓN</span><h2>Estamos para ayudarte.</h2>
+      <p>Consulta sobre productos, distribución, pedidos o información comercial.</p>
+      <div class="contact-item"><b>Ubicación</b><span>Camino a Santivañez, Zona Final Panamericana, Cochabamba, Bolivia.</span></div>
+      <div class="contact-item"><b>Área de atención</b><span>Ventas y atención al cliente.</span></div>
+      <div class="contact-status" id="contact-status" role="status">Canal comercial pendiente de confirmación por PROALIT.</div>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <label>Nombre<input required name="nombre" type="text" placeholder="Tu nombre"></label>
+      <label>Correo electrónico<input required name="correo" type="email" placeholder="tu@email.com"></label>
+      <label>Motivo<select name="motivo"><option>Consulta de producto</option><option>Pedido</option><option>Distribución</option><option>Otro</option></select></label>
+      <label>Mensaje<textarea required name="mensaje" rows="6" placeholder="Escribe tu mensaje..."></textarea></label>
+      <button class="btn btn-primary" id="contact-submit" type="submit" disabled>Enviar consulta</button>
+      <p class="form-help">El envío se habilitará cuando se incorpore un correo o número de WhatsApp comercial autorizado. No se mostrará un aviso de envío exitoso mientras no exista un canal configurado.</p>
+    </form>
+  </section>
+</main>
+<footer class="footer"><div><img class="footer-logo" src="assets/logo-proalit.webp" alt="PROALIT"><p>Calidad que se disfruta.</p></div><div class="footer-links"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="nosotros.html">Nosotros</a></div><small>© 2026 PROALIT S.R.L.</small></footer>
+</body></html>
